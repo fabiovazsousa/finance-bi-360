@@ -1,0 +1,51 @@
+Tabela;Coluna;Tipo;Descricao
+Titulos;TituloID;int64;Chave
+Titulos;Emissao;dateTime;Data sem horario
+Titulos;Vencimento;dateTime;Data sem horario
+Titulos;CategoriaID;int64;Chave
+Titulos;CentroID;int64;Chave
+Titulos;EntidadeID;int64;Chave
+Titulos;ContaID;int64;Chave
+Titulos;ValorTitulo;decimal;Consultar regras em METODOLOGIA.md
+Titulos;ValorBaixado;decimal;Consultar regras em METODOLOGIA.md
+Titulos;SaldoAberto;decimal;Valor nominal menos baixas ate corte
+Titulos;DiasAtraso;int64;Consultar regras em METODOLOGIA.md
+Titulos;Faixa;string;Consultar regras em METODOLOGIA.md
+Titulos;DataPrevista;dateTime;Data sem horario
+Baixas;BaixaID;int64;Chave
+Baixas;TituloID;int64;Chave
+Baixas;Data;dateTime;Data sem horario
+Baixas;CategoriaID;int64;Chave
+Baixas;CentroID;int64;Chave
+Baixas;EntidadeID;int64;Chave
+Baixas;ContaID;int64;Chave
+Baixas;Valor;decimal;Consultar regras em METODOLOGIA.md
+Orcamento;Data;dateTime;Data sem horario
+Orcamento;CategoriaID;int64;Chave
+Orcamento;CentroID;int64;Chave
+Orcamento;ValorOrcado;decimal;Consultar regras em METODOLOGIA.md
+Calendario;Data;dateTime;Data sem horario
+Calendario;Ano;int64;Consultar regras em METODOLOGIA.md
+Calendario;Mes;int64;Consultar regras em METODOLOGIA.md
+Calendario;AnoMes;string;Consultar regras em METODOLOGIA.md
+Calendario;AnoMesOrdem;int64;Consultar regras em METODOLOGIA.md
+Vencimentos;Data;dateTime;Data sem horario
+Vencimentos;Ano;int64;Consultar regras em METODOLOGIA.md
+Vencimentos;Mes;int64;Consultar regras em METODOLOGIA.md
+Vencimentos;AnoMes;string;Consultar regras em METODOLOGIA.md
+Vencimentos;AnoMesOrdem;int64;Consultar regras em METODOLOGIA.md
+Categorias;CategoriaID;int64;Chave
+Categorias;Categoria;string;Consultar regras em METODOLOGIA.md
+Categorias;Natureza;string;Consultar regras em METODOLOGIA.md
+Centros;CentroID;int64;Chave
+Centros;Centro;string;Consultar regras em METODOLOGIA.md
+Entidades;EntidadeID;int64;Chave
+Entidades;Entidade;string;Consultar regras em METODOLOGIA.md
+Entidades;Tipo;string;Consultar regras em METODOLOGIA.md
+Contas;ContaID;int64;Chave
+Contas;Conta;string;Consultar regras em METODOLOGIA.md
+Contas;SaldoInicial;decimal;Consultar regras em METODOLOGIA.md
+Parametros;DataCorte;dateTime;Data sem horario
+Parametros;Inicio;dateTime;Data sem horario
+Parametros;DiasRecuperacao;int64;Consultar regras em METODOLOGIA.md
+Medidas;ID;int64;Chave

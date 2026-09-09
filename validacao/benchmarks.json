@@ -1,0 +1,13 @@
+{
+  "corte": "2026-08-31",
+  "titulos": 2076,
+  "baixas": 2037,
+  "recebimentos": 3881201.69,
+  "pagamentos": 2567571.56,
+  "resultado": 1313630.13,
+  "saldoFinal": 1393630.13,
+  "abertoReceber": 695123.17,
+  "abertoPagar": 429279.53,
+  "vencidoReceber": 513289.22,
+  "vencidoPagar": 264805.9
+}

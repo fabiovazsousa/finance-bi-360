@@ -1,0 +1,14 @@
+Origem;Coluna;Destino;Coluna;Direcao
+Titulos;CategoriaID;Categorias;CategoriaID;Dimensao para fato
+Titulos;CentroID;Centros;CentroID;Dimensao para fato
+Titulos;EntidadeID;Entidades;EntidadeID;Dimensao para fato
+Titulos;ContaID;Contas;ContaID;Dimensao para fato
+Baixas;CategoriaID;Categorias;CategoriaID;Dimensao para fato
+Baixas;CentroID;Centros;CentroID;Dimensao para fato
+Baixas;EntidadeID;Entidades;EntidadeID;Dimensao para fato
+Baixas;ContaID;Contas;ContaID;Dimensao para fato
+Orcamento;CategoriaID;Categorias;CategoriaID;Dimensao para fato
+Orcamento;CentroID;Centros;CentroID;Dimensao para fato
+Baixas;Data;Calendario;Data;Dimensao para fato
+Orcamento;Data;Calendario;Data;Dimensao para fato
+Titulos;Vencimento;Vencimentos;Data;Dimensao para fato

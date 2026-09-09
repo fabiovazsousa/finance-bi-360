@@ -1,0 +1,135 @@
+// 01 Caixa | 
+Recebimentos =
+CALCULATE(SUM(Baixas[Valor]), KEEPFILTERS(Categorias[Natureza] = "Receita"))
+
+// 01 Caixa | 
+Pagamentos =
+CALCULATE(SUM(Baixas[Valor]), KEEPFILTERS(Categorias[Natureza] = "Despesa"))
+
+// 01 Caixa | 
+Resultado de caixa =
+COALESCE([Recebimentos],0) - COALESCE([Pagamentos],0)
+
+// 01 Caixa | Resultado de caixa / recebimentos. Nao e margem contabil.
+Margem de caixa =
+DIVIDE([Resultado de caixa], [Recebimentos])
+
+// 01 Caixa | 
+Recebimentos mes anterior =
+CALCULATE([Recebimentos], DATEADD(Calendario[Data], -1, MONTH))
+
+// 01 Caixa | Compare meses completos.
+Variacao recebimentos MoM =
+DIVIDE([Recebimentos]-[Recebimentos mes anterior], [Recebimentos mes anterior])
+
+// 01 Caixa | 
+Saldo inicial cadastrado =
+SUM(Contas[SaldoInicial])
+
+// 01 Caixa | Saldo por conta; em branco para meses futuros ou sob cortes por categoria, centro ou entidade.
+Saldo acumulado =
+VAR C = MAX(Parametros[DataCorte]) VAR D = MIN(MAX(Calendario[Data]), C) RETURN IF(MIN(Calendario[Data]) > C || ISFILTERED(Categorias) || ISFILTERED(Centros) || ISFILTERED(Entidades), BLANK(), [Saldo inicial cadastrado] + CALCULATE([Resultado de caixa], FILTER(ALL(Calendario), Calendario[Data] <= D)))
+
+// 01 Caixa | 
+Saldo inicio periodo =
+VAR D = MIN(Calendario[Data]) RETURN IF(ISFILTERED(Categorias) || ISFILTERED(Centros) || ISFILTERED(Entidades), BLANK(), [Saldo inicial cadastrado] + CALCULATE([Resultado de caixa], FILTER(ALL(Calendario), Calendario[Data] < D)))
+
+// 02 Carteira | Saldo na data de corte; filtros de Vencimentos selecionam a carteira.
+Receber em aberto =
+CALCULATE(SUM(Titulos[SaldoAberto]), KEEPFILTERS(Categorias[Natureza]="Receita"))
+
+// 02 Carteira | Saldo na data de corte.
+Pagar em aberto =
+CALCULATE(SUM(Titulos[SaldoAberto]), KEEPFILTERS(Categorias[Natureza]="Despesa"))
+
+// 02 Carteira | Vencimento anterior ao corte; inclui apenas saldo residual.
+Receber vencido =
+VAR D = MAX(Parametros[DataCorte]) RETURN CALCULATE([Receber em aberto], KEEPFILTERS(Titulos[Vencimento] < D))
+
+// 02 Carteira | Vencimento anterior ao corte.
+Pagar vencido =
+VAR D = MAX(Parametros[DataCorte]) RETURN CALCULATE([Pagar em aberto], KEEPFILTERS(Titulos[Vencimento] < D))
+
+// 02 Carteira | 
+Receber a vencer =
+[Receber em aberto] - [Receber vencido]
+
+// 02 Carteira | 
+Pagar a vencer =
+[Pagar em aberto] - [Pagar vencido]
+
+// 02 Carteira | Denominador: saldo a receber aberto, nao faturamento.
+Percentual vencido da carteira =
+DIVIDE([Receber vencido],[Receber em aberto])
+
+// 02 Carteira | Valor nominal da carteira por vencimento.
+Receita titulada =
+CALCULATE(SUM(Titulos[ValorTitulo]), KEEPFILTERS(Categorias[Natureza]="Receita"))
+
+// 02 Carteira | Valor nominal por vencimento.
+Despesa titulada =
+CALCULATE(SUM(Titulos[ValorTitulo]), KEEPFILTERS(Categorias[Natureza]="Despesa"))
+
+// 02 Carteira | 
+Saldo do titulo =
+SUM(Titulos[SaldoAberto])
+
+// 02 Carteira | Somente vencimentos futuros contratados.
+Receber proximo 30d =
+VAR D=MAX(Parametros[DataCorte]) RETURN CALCULATE([Receber em aberto], KEEPFILTERS(Titulos[Vencimento]>D), KEEPFILTERS(Titulos[Vencimento]<=D+30))
+
+// 02 Carteira | 
+Pagar proximo 30d =
+VAR D=MAX(Parametros[DataCorte]) RETURN CALCULATE([Pagar em aberto], KEEPFILTERS(Titulos[Vencimento]>D), KEEPFILTERS(Titulos[Vencimento]<=D+30))
+
+// 02 Carteira | Dias da emissao ate cada baixa, ponderados pelo valor; nao e DSO.
+Prazo recebimento ponderado =
+VAR R = FILTER(Baixas, RELATED(Categorias[Natureza])="Receita") RETURN DIVIDE(SUMX(R, Baixas[Valor] * DATEDIFF(LOOKUPVALUE(Titulos[Emissao],Titulos[TituloID],Baixas[TituloID]),Baixas[Data],DAY)),SUMX(R,Baixas[Valor]))
+
+// 03 Orcamento | Orcamento de caixa por mes/categoria/centro; sem detalhe por entidade/conta.
+Orcamento receita =
+IF(NOT(ISFILTERED(Entidades) || ISFILTERED(Contas)), CALCULATE(SUM(Orcamento[ValorOrcado]), KEEPFILTERS(Categorias[Natureza]="Receita")))
+
+// 03 Orcamento | 
+Orcamento despesa =
+IF(NOT(ISFILTERED(Entidades) || ISFILTERED(Contas)), CALCULATE(SUM(Orcamento[ValorOrcado]), KEEPFILTERS(Categorias[Natureza]="Despesa")))
+
+// 03 Orcamento | Positivo favoravel.
+Desvio receita =
+IF(NOT ISBLANK([Orcamento receita]), [Recebimentos]-[Orcamento receita])
+
+// 03 Orcamento | Positivo desfavoravel.
+Desvio despesa =
+IF(NOT ISBLANK([Orcamento despesa]), [Pagamentos]-[Orcamento despesa])
+
+// 03 Orcamento | 
+Desvio receita percentual =
+DIVIDE([Desvio receita],[Orcamento receita])
+
+// 03 Orcamento | 
+Desvio despesa percentual =
+DIVIDE([Desvio despesa],[Orcamento despesa])
+
+// 03 Orcamento | Positivo favoravel.
+Desvio favoravel resultado =
+IF(NOT ISBLANK([Orcamento receita]) && NOT ISBLANK([Orcamento despesa]), [Resultado de caixa]-([Orcamento receita]-[Orcamento despesa]))
+
+// 04 Projecao | Somente carteira existente; vencidos assumidos em corte+30 dias.
+Entradas projetadas =
+CALCULATE([Receber em aberto], TREATAS(VALUES(Calendario[Data]), Titulos[DataPrevista]))
+
+// 04 Projecao | Somente saldo residual; nao inclui despesas futuras nao contratadas.
+Saidas projetadas =
+CALCULATE([Pagar em aberto], TREATAS(VALUES(Calendario[Data]), Titulos[DataPrevista]))
+
+// 04 Projecao | Cenario contratual; nao e previsao estatistica.
+Saldo projetado =
+VAR D=MAX(Calendario[Data]) VAR C=MAX(Parametros[DataCorte]) VAR Base=CALCULATE([Saldo acumulado],FILTER(ALL(Calendario),Calendario[Data]=C)) VAR E=CALCULATE([Entradas projetadas],FILTER(ALL(Calendario),Calendario[Data]>C && Calendario[Data]<=D)) VAR S=CALCULATE([Saidas projetadas],FILTER(ALL(Calendario),Calendario[Data]>C && Calendario[Data]<=D)) RETURN IF(D<=C || ISFILTERED(Categorias) || ISFILTERED(Centros) || ISFILTERED(Entidades), BLANK(), Base+E-S)
+
+// 00 Contexto | 
+Data de corte =
+MAX(Parametros[DataCorte])
+
+// 00 Contexto | 
+Titulos na carteira =
+COUNTROWS(Titulos)

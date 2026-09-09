@@ -1,0 +1,62 @@
+{
+  "status": "PASS",
+  "escopo": "Dados, referencias e estruturas locais. Nao executa DAX/M ou renderizacao no Power BI Desktop.",
+  "checks": [
+    {
+      "controle": "IDs unicos de titulos",
+      "resultado": "PASS"
+    },
+    {
+      "controle": "IDs unicos de baixas",
+      "resultado": "PASS"
+    },
+    {
+      "controle": "Integridade de baixas, datas e dimensoes",
+      "resultado": "PASS"
+    },
+    {
+      "controle": "Sem baixa superior ao nominal",
+      "resultado": "PASS"
+    },
+    {
+      "controle": "Saldos residuais reconciliados por titulo",
+      "resultado": "PASS"
+    },
+    {
+      "controle": "Pagamentos parciais presentes",
+      "resultado": "PASS"
+    },
+    {
+      "controle": "24 meses historicos",
+      "resultado": "PASS"
+    },
+    {
+      "controle": "Orcamento unico por mes categoria centro",
+      "resultado": "PASS"
+    },
+    {
+      "controle": "Faixas de atraso presentes",
+      "resultado": "PASS"
+    },
+    {
+      "controle": "Relacionamentos, chaves e cardinalidades",
+      "resultado": "PASS"
+    },
+    {
+      "controle": "JSONs parseaveis",
+      "resultado": "PASS"
+    },
+    {
+      "controle": "55 visuais com campos validos e dentro da pagina",
+      "resultado": "PASS"
+    },
+    {
+      "controle": "7 controles Excel com cache zero",
+      "resultado": "PASS"
+    },
+    {
+      "controle": "Sem erros Excel armazenados",
+      "resultado": "PASS"
+    }
+  ]
+}

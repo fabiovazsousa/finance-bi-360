@@ -1,0 +1,1870 @@
+[
+  {
+    "page": "executivo",
+    "type": "textbox",
+    "title": "",
+    "x": 24,
+    "y": 12,
+    "w": 1220,
+    "h": 66,
+    "roles": {}
+  },
+  {
+    "page": "executivo",
+    "type": "slicer",
+    "title": "Mes de caixa / planejamento",
+    "x": 24,
+    "y": 80,
+    "w": 388,
+    "h": 46,
+    "roles": {
+      "Values": [
+        {
+          "field": {
+            "Column": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Calendario"
+                }
+              },
+              "Property": "AnoMes"
+            }
+          },
+          "queryRef": "Calendario.AnoMes",
+          "nativeQueryRef": "AnoMes"
+        }
+      ]
+    }
+  },
+  {
+    "page": "executivo",
+    "type": "slicer",
+    "title": "Centro de custo",
+    "x": 436,
+    "y": 80,
+    "w": 388,
+    "h": 46,
+    "roles": {
+      "Values": [
+        {
+          "field": {
+            "Column": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Centros"
+                }
+              },
+              "Property": "Centro"
+            }
+          },
+          "queryRef": "Centros.Centro",
+          "nativeQueryRef": "Centro"
+        }
+      ]
+    }
+  },
+  {
+    "page": "executivo",
+    "type": "slicer",
+    "title": "Categoria",
+    "x": 848,
+    "y": 80,
+    "w": 388,
+    "h": 46,
+    "roles": {
+      "Values": [
+        {
+          "field": {
+            "Column": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Categorias"
+                }
+              },
+              "Property": "Categoria"
+            }
+          },
+          "queryRef": "Categorias.Categoria",
+          "nativeQueryRef": "Categoria"
+        }
+      ]
+    }
+  },
+  {
+    "page": "receber",
+    "type": "textbox",
+    "title": "",
+    "x": 24,
+    "y": 12,
+    "w": 1220,
+    "h": 66,
+    "roles": {}
+  },
+  {
+    "page": "receber",
+    "type": "slicer",
+    "title": "Mes de vencimento | carteira no corte",
+    "x": 24,
+    "y": 80,
+    "w": 388,
+    "h": 46,
+    "roles": {
+      "Values": [
+        {
+          "field": {
+            "Column": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Vencimentos"
+                }
+              },
+              "Property": "AnoMes"
+            }
+          },
+          "queryRef": "Vencimentos.AnoMes",
+          "nativeQueryRef": "AnoMes"
+        }
+      ]
+    }
+  },
+  {
+    "page": "receber",
+    "type": "slicer",
+    "title": "Centro de custo",
+    "x": 436,
+    "y": 80,
+    "w": 388,
+    "h": 46,
+    "roles": {
+      "Values": [
+        {
+          "field": {
+            "Column": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Centros"
+                }
+              },
+              "Property": "Centro"
+            }
+          },
+          "queryRef": "Centros.Centro",
+          "nativeQueryRef": "Centro"
+        }
+      ]
+    }
+  },
+  {
+    "page": "receber",
+    "type": "slicer",
+    "title": "Categoria",
+    "x": 848,
+    "y": 80,
+    "w": 388,
+    "h": 46,
+    "roles": {
+      "Values": [
+        {
+          "field": {
+            "Column": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Categorias"
+                }
+              },
+              "Property": "Categoria"
+            }
+          },
+          "queryRef": "Categorias.Categoria",
+          "nativeQueryRef": "Categoria"
+        }
+      ]
+    }
+  },
+  {
+    "page": "pagar",
+    "type": "textbox",
+    "title": "",
+    "x": 24,
+    "y": 12,
+    "w": 1220,
+    "h": 66,
+    "roles": {}
+  },
+  {
+    "page": "pagar",
+    "type": "slicer",
+    "title": "Mes de vencimento | carteira no corte",
+    "x": 24,
+    "y": 80,
+    "w": 388,
+    "h": 46,
+    "roles": {
+      "Values": [
+        {
+          "field": {
+            "Column": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Vencimentos"
+                }
+              },
+              "Property": "AnoMes"
+            }
+          },
+          "queryRef": "Vencimentos.AnoMes",
+          "nativeQueryRef": "AnoMes"
+        }
+      ]
+    }
+  },
+  {
+    "page": "pagar",
+    "type": "slicer",
+    "title": "Centro de custo",
+    "x": 436,
+    "y": 80,
+    "w": 388,
+    "h": 46,
+    "roles": {
+      "Values": [
+        {
+          "field": {
+            "Column": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Centros"
+                }
+              },
+              "Property": "Centro"
+            }
+          },
+          "queryRef": "Centros.Centro",
+          "nativeQueryRef": "Centro"
+        }
+      ]
+    }
+  },
+  {
+    "page": "pagar",
+    "type": "slicer",
+    "title": "Categoria",
+    "x": 848,
+    "y": 80,
+    "w": 388,
+    "h": 46,
+    "roles": {
+      "Values": [
+        {
+          "field": {
+            "Column": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Categorias"
+                }
+              },
+              "Property": "Categoria"
+            }
+          },
+          "queryRef": "Categorias.Categoria",
+          "nativeQueryRef": "Categoria"
+        }
+      ]
+    }
+  },
+  {
+    "page": "orcamento",
+    "type": "textbox",
+    "title": "",
+    "x": 24,
+    "y": 12,
+    "w": 1220,
+    "h": 66,
+    "roles": {}
+  },
+  {
+    "page": "orcamento",
+    "type": "slicer",
+    "title": "Mes de caixa / planejamento",
+    "x": 24,
+    "y": 80,
+    "w": 388,
+    "h": 46,
+    "roles": {
+      "Values": [
+        {
+          "field": {
+            "Column": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Calendario"
+                }
+              },
+              "Property": "AnoMes"
+            }
+          },
+          "queryRef": "Calendario.AnoMes",
+          "nativeQueryRef": "AnoMes"
+        }
+      ]
+    }
+  },
+  {
+    "page": "orcamento",
+    "type": "slicer",
+    "title": "Centro de custo",
+    "x": 436,
+    "y": 80,
+    "w": 388,
+    "h": 46,
+    "roles": {
+      "Values": [
+        {
+          "field": {
+            "Column": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Centros"
+                }
+              },
+              "Property": "Centro"
+            }
+          },
+          "queryRef": "Centros.Centro",
+          "nativeQueryRef": "Centro"
+        }
+      ]
+    }
+  },
+  {
+    "page": "orcamento",
+    "type": "slicer",
+    "title": "Categoria",
+    "x": 848,
+    "y": 80,
+    "w": 388,
+    "h": 46,
+    "roles": {
+      "Values": [
+        {
+          "field": {
+            "Column": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Categorias"
+                }
+              },
+              "Property": "Categoria"
+            }
+          },
+          "queryRef": "Categorias.Categoria",
+          "nativeQueryRef": "Categoria"
+        }
+      ]
+    }
+  },
+  {
+    "page": "caixa",
+    "type": "textbox",
+    "title": "",
+    "x": 24,
+    "y": 12,
+    "w": 1220,
+    "h": 66,
+    "roles": {}
+  },
+  {
+    "page": "caixa",
+    "type": "slicer",
+    "title": "Mes de caixa / planejamento",
+    "x": 24,
+    "y": 80,
+    "w": 388,
+    "h": 46,
+    "roles": {
+      "Values": [
+        {
+          "field": {
+            "Column": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Calendario"
+                }
+              },
+              "Property": "AnoMes"
+            }
+          },
+          "queryRef": "Calendario.AnoMes",
+          "nativeQueryRef": "AnoMes"
+        }
+      ]
+    }
+  },
+  {
+    "page": "caixa",
+    "type": "slicer",
+    "title": "Centro de custo",
+    "x": 436,
+    "y": 80,
+    "w": 388,
+    "h": 46,
+    "roles": {
+      "Values": [
+        {
+          "field": {
+            "Column": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Centros"
+                }
+              },
+              "Property": "Centro"
+            }
+          },
+          "queryRef": "Centros.Centro",
+          "nativeQueryRef": "Centro"
+        }
+      ]
+    }
+  },
+  {
+    "page": "caixa",
+    "type": "slicer",
+    "title": "Categoria",
+    "x": 848,
+    "y": 80,
+    "w": 388,
+    "h": 46,
+    "roles": {
+      "Values": [
+        {
+          "field": {
+            "Column": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Categorias"
+                }
+              },
+              "Property": "Categoria"
+            }
+          },
+          "queryRef": "Categorias.Categoria",
+          "nativeQueryRef": "Categoria"
+        }
+      ]
+    }
+  },
+  {
+    "page": "executivo",
+    "type": "card",
+    "title": "Recebimentos",
+    "x": 24,
+    "y": 134,
+    "w": 292,
+    "h": 112,
+    "roles": {
+      "Values": [
+        {
+          "field": {
+            "Measure": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Medidas"
+                }
+              },
+              "Property": "Recebimentos"
+            }
+          },
+          "queryRef": "Medidas.Recebimentos",
+          "nativeQueryRef": "Recebimentos"
+        }
+      ]
+    }
+  },
+  {
+    "page": "executivo",
+    "type": "card",
+    "title": "Pagamentos",
+    "x": 332,
+    "y": 134,
+    "w": 292,
+    "h": 112,
+    "roles": {
+      "Values": [
+        {
+          "field": {
+            "Measure": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Medidas"
+                }
+              },
+              "Property": "Pagamentos"
+            }
+          },
+          "queryRef": "Medidas.Pagamentos",
+          "nativeQueryRef": "Pagamentos"
+        }
+      ]
+    }
+  },
+  {
+    "page": "executivo",
+    "type": "card",
+    "title": "Resultado de caixa",
+    "x": 640,
+    "y": 134,
+    "w": 292,
+    "h": 112,
+    "roles": {
+      "Values": [
+        {
+          "field": {
+            "Measure": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Medidas"
+                }
+              },
+              "Property": "Resultado de caixa"
+            }
+          },
+          "queryRef": "Medidas.Resultado de caixa",
+          "nativeQueryRef": "Resultado de caixa"
+        }
+      ]
+    }
+  },
+  {
+    "page": "executivo",
+    "type": "card",
+    "title": "Margem de caixa",
+    "x": 948,
+    "y": 134,
+    "w": 292,
+    "h": 112,
+    "roles": {
+      "Values": [
+        {
+          "field": {
+            "Measure": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Medidas"
+                }
+              },
+              "Property": "Margem de caixa"
+            }
+          },
+          "queryRef": "Medidas.Margem de caixa",
+          "nativeQueryRef": "Margem de caixa"
+        }
+      ]
+    }
+  },
+  {
+    "page": "executivo",
+    "type": "lineChart",
+    "title": "Recebimentos e pagamentos por mes (R$)",
+    "x": 24,
+    "y": 262,
+    "w": 750,
+    "h": 272,
+    "roles": {
+      "Category": [
+        {
+          "field": {
+            "Column": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Calendario"
+                }
+              },
+              "Property": "AnoMes"
+            }
+          },
+          "queryRef": "Calendario.AnoMes",
+          "nativeQueryRef": "AnoMes"
+        }
+      ],
+      "Y": [
+        {
+          "field": {
+            "Measure": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Medidas"
+                }
+              },
+              "Property": "Recebimentos"
+            }
+          },
+          "queryRef": "Medidas.Recebimentos",
+          "nativeQueryRef": "Recebimentos"
+        },
+        {
+          "field": {
+            "Measure": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Medidas"
+                }
+              },
+              "Property": "Pagamentos"
+            }
+          },
+          "queryRef": "Medidas.Pagamentos",
+          "nativeQueryRef": "Pagamentos"
+        }
+      ]
+    }
+  },
+  {
+    "page": "executivo",
+    "type": "clusteredBarChart",
+    "title": "Pagamentos por categoria (R$)",
+    "x": 790,
+    "y": 262,
+    "w": 450,
+    "h": 272,
+    "roles": {
+      "Category": [
+        {
+          "field": {
+            "Column": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Categorias"
+                }
+              },
+              "Property": "Categoria"
+            }
+          },
+          "queryRef": "Categorias.Categoria",
+          "nativeQueryRef": "Categoria"
+        }
+      ],
+      "Y": [
+        {
+          "field": {
+            "Measure": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Medidas"
+                }
+              },
+              "Property": "Pagamentos"
+            }
+          },
+          "queryRef": "Medidas.Pagamentos",
+          "nativeQueryRef": "Pagamentos"
+        }
+      ]
+    }
+  },
+  {
+    "page": "executivo",
+    "type": "tableEx",
+    "title": "Fechamento mensal | MoM compara periodos completos",
+    "x": 24,
+    "y": 550,
+    "w": 1216,
+    "h": 266,
+    "roles": {
+      "Values": [
+        {
+          "field": {
+            "Column": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Calendario"
+                }
+              },
+              "Property": "AnoMes"
+            }
+          },
+          "queryRef": "Calendario.AnoMes",
+          "nativeQueryRef": "AnoMes"
+        },
+        {
+          "field": {
+            "Measure": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Medidas"
+                }
+              },
+              "Property": "Recebimentos"
+            }
+          },
+          "queryRef": "Medidas.Recebimentos",
+          "nativeQueryRef": "Recebimentos"
+        },
+        {
+          "field": {
+            "Measure": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Medidas"
+                }
+              },
+              "Property": "Pagamentos"
+            }
+          },
+          "queryRef": "Medidas.Pagamentos",
+          "nativeQueryRef": "Pagamentos"
+        },
+        {
+          "field": {
+            "Measure": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Medidas"
+                }
+              },
+              "Property": "Resultado de caixa"
+            }
+          },
+          "queryRef": "Medidas.Resultado de caixa",
+          "nativeQueryRef": "Resultado de caixa"
+        },
+        {
+          "field": {
+            "Measure": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Medidas"
+                }
+              },
+              "Property": "Variacao recebimentos MoM"
+            }
+          },
+          "queryRef": "Medidas.Variacao recebimentos MoM",
+          "nativeQueryRef": "Variacao recebimentos MoM"
+        }
+      ]
+    }
+  },
+  {
+    "page": "receber",
+    "type": "card",
+    "title": "Receber em aberto",
+    "x": 24,
+    "y": 134,
+    "w": 292,
+    "h": 112,
+    "roles": {
+      "Values": [
+        {
+          "field": {
+            "Measure": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Medidas"
+                }
+              },
+              "Property": "Receber em aberto"
+            }
+          },
+          "queryRef": "Medidas.Receber em aberto",
+          "nativeQueryRef": "Receber em aberto"
+        }
+      ]
+    }
+  },
+  {
+    "page": "receber",
+    "type": "card",
+    "title": "Receber vencido",
+    "x": 332,
+    "y": 134,
+    "w": 292,
+    "h": 112,
+    "roles": {
+      "Values": [
+        {
+          "field": {
+            "Measure": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Medidas"
+                }
+              },
+              "Property": "Receber vencido"
+            }
+          },
+          "queryRef": "Medidas.Receber vencido",
+          "nativeQueryRef": "Receber vencido"
+        }
+      ]
+    }
+  },
+  {
+    "page": "receber",
+    "type": "card",
+    "title": "Receber a vencer",
+    "x": 640,
+    "y": 134,
+    "w": 292,
+    "h": 112,
+    "roles": {
+      "Values": [
+        {
+          "field": {
+            "Measure": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Medidas"
+                }
+              },
+              "Property": "Receber a vencer"
+            }
+          },
+          "queryRef": "Medidas.Receber a vencer",
+          "nativeQueryRef": "Receber a vencer"
+        }
+      ]
+    }
+  },
+  {
+    "page": "receber",
+    "type": "card",
+    "title": "Receber proximo 30d",
+    "x": 948,
+    "y": 134,
+    "w": 292,
+    "h": 112,
+    "roles": {
+      "Values": [
+        {
+          "field": {
+            "Measure": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Medidas"
+                }
+              },
+              "Property": "Receber proximo 30d"
+            }
+          },
+          "queryRef": "Medidas.Receber proximo 30d",
+          "nativeQueryRef": "Receber proximo 30d"
+        }
+      ]
+    }
+  },
+  {
+    "page": "receber",
+    "type": "clusteredBarChart",
+    "title": "Saldo residual por faixa de atraso (R$)",
+    "x": 24,
+    "y": 262,
+    "w": 600,
+    "h": 245,
+    "roles": {
+      "Category": [
+        {
+          "field": {
+            "Column": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Titulos"
+                }
+              },
+              "Property": "Faixa"
+            }
+          },
+          "queryRef": "Titulos.Faixa",
+          "nativeQueryRef": "Faixa"
+        }
+      ],
+      "Y": [
+        {
+          "field": {
+            "Measure": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Medidas"
+                }
+              },
+              "Property": "Receber em aberto"
+            }
+          },
+          "queryRef": "Medidas.Receber em aberto",
+          "nativeQueryRef": "Receber em aberto"
+        }
+      ]
+    }
+  },
+  {
+    "page": "receber",
+    "type": "clusteredBarChart",
+    "title": "Carteira por contraparte (R$)",
+    "x": 640,
+    "y": 262,
+    "w": 600,
+    "h": 245,
+    "roles": {
+      "Category": [
+        {
+          "field": {
+            "Column": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Entidades"
+                }
+              },
+              "Property": "Entidade"
+            }
+          },
+          "queryRef": "Entidades.Entidade",
+          "nativeQueryRef": "Entidade"
+        }
+      ],
+      "Y": [
+        {
+          "field": {
+            "Measure": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Medidas"
+                }
+              },
+              "Property": "Receber em aberto"
+            }
+          },
+          "queryRef": "Medidas.Receber em aberto",
+          "nativeQueryRef": "Receber em aberto"
+        }
+      ]
+    }
+  },
+  {
+    "page": "receber",
+    "type": "tableEx",
+    "title": "Titulos | saldo na data de corte",
+    "x": 24,
+    "y": 523,
+    "w": 1216,
+    "h": 293,
+    "roles": {
+      "Values": [
+        {
+          "field": {
+            "Column": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Titulos"
+                }
+              },
+              "Property": "TituloID"
+            }
+          },
+          "queryRef": "Titulos.TituloID",
+          "nativeQueryRef": "TituloID"
+        },
+        {
+          "field": {
+            "Column": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Titulos"
+                }
+              },
+              "Property": "Vencimento"
+            }
+          },
+          "queryRef": "Titulos.Vencimento",
+          "nativeQueryRef": "Vencimento"
+        },
+        {
+          "field": {
+            "Column": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Titulos"
+                }
+              },
+              "Property": "Faixa"
+            }
+          },
+          "queryRef": "Titulos.Faixa",
+          "nativeQueryRef": "Faixa"
+        },
+        {
+          "field": {
+            "Measure": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Medidas"
+                }
+              },
+              "Property": "Receber em aberto"
+            }
+          },
+          "queryRef": "Medidas.Receber em aberto",
+          "nativeQueryRef": "Receber em aberto"
+        }
+      ]
+    }
+  },
+  {
+    "page": "pagar",
+    "type": "card",
+    "title": "Pagar em aberto",
+    "x": 24,
+    "y": 134,
+    "w": 292,
+    "h": 112,
+    "roles": {
+      "Values": [
+        {
+          "field": {
+            "Measure": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Medidas"
+                }
+              },
+              "Property": "Pagar em aberto"
+            }
+          },
+          "queryRef": "Medidas.Pagar em aberto",
+          "nativeQueryRef": "Pagar em aberto"
+        }
+      ]
+    }
+  },
+  {
+    "page": "pagar",
+    "type": "card",
+    "title": "Pagar vencido",
+    "x": 332,
+    "y": 134,
+    "w": 292,
+    "h": 112,
+    "roles": {
+      "Values": [
+        {
+          "field": {
+            "Measure": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Medidas"
+                }
+              },
+              "Property": "Pagar vencido"
+            }
+          },
+          "queryRef": "Medidas.Pagar vencido",
+          "nativeQueryRef": "Pagar vencido"
+        }
+      ]
+    }
+  },
+  {
+    "page": "pagar",
+    "type": "card",
+    "title": "Pagar a vencer",
+    "x": 640,
+    "y": 134,
+    "w": 292,
+    "h": 112,
+    "roles": {
+      "Values": [
+        {
+          "field": {
+            "Measure": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Medidas"
+                }
+              },
+              "Property": "Pagar a vencer"
+            }
+          },
+          "queryRef": "Medidas.Pagar a vencer",
+          "nativeQueryRef": "Pagar a vencer"
+        }
+      ]
+    }
+  },
+  {
+    "page": "pagar",
+    "type": "card",
+    "title": "Pagar proximo 30d",
+    "x": 948,
+    "y": 134,
+    "w": 292,
+    "h": 112,
+    "roles": {
+      "Values": [
+        {
+          "field": {
+            "Measure": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Medidas"
+                }
+              },
+              "Property": "Pagar proximo 30d"
+            }
+          },
+          "queryRef": "Medidas.Pagar proximo 30d",
+          "nativeQueryRef": "Pagar proximo 30d"
+        }
+      ]
+    }
+  },
+  {
+    "page": "pagar",
+    "type": "clusteredBarChart",
+    "title": "Saldo residual por faixa de atraso (R$)",
+    "x": 24,
+    "y": 262,
+    "w": 600,
+    "h": 245,
+    "roles": {
+      "Category": [
+        {
+          "field": {
+            "Column": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Titulos"
+                }
+              },
+              "Property": "Faixa"
+            }
+          },
+          "queryRef": "Titulos.Faixa",
+          "nativeQueryRef": "Faixa"
+        }
+      ],
+      "Y": [
+        {
+          "field": {
+            "Measure": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Medidas"
+                }
+              },
+              "Property": "Pagar em aberto"
+            }
+          },
+          "queryRef": "Medidas.Pagar em aberto",
+          "nativeQueryRef": "Pagar em aberto"
+        }
+      ]
+    }
+  },
+  {
+    "page": "pagar",
+    "type": "clusteredBarChart",
+    "title": "Carteira por contraparte (R$)",
+    "x": 640,
+    "y": 262,
+    "w": 600,
+    "h": 245,
+    "roles": {
+      "Category": [
+        {
+          "field": {
+            "Column": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Entidades"
+                }
+              },
+              "Property": "Entidade"
+            }
+          },
+          "queryRef": "Entidades.Entidade",
+          "nativeQueryRef": "Entidade"
+        }
+      ],
+      "Y": [
+        {
+          "field": {
+            "Measure": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Medidas"
+                }
+              },
+              "Property": "Pagar em aberto"
+            }
+          },
+          "queryRef": "Medidas.Pagar em aberto",
+          "nativeQueryRef": "Pagar em aberto"
+        }
+      ]
+    }
+  },
+  {
+    "page": "pagar",
+    "type": "tableEx",
+    "title": "Titulos | saldo na data de corte",
+    "x": 24,
+    "y": 523,
+    "w": 1216,
+    "h": 293,
+    "roles": {
+      "Values": [
+        {
+          "field": {
+            "Column": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Titulos"
+                }
+              },
+              "Property": "TituloID"
+            }
+          },
+          "queryRef": "Titulos.TituloID",
+          "nativeQueryRef": "TituloID"
+        },
+        {
+          "field": {
+            "Column": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Titulos"
+                }
+              },
+              "Property": "Vencimento"
+            }
+          },
+          "queryRef": "Titulos.Vencimento",
+          "nativeQueryRef": "Vencimento"
+        },
+        {
+          "field": {
+            "Column": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Titulos"
+                }
+              },
+              "Property": "Faixa"
+            }
+          },
+          "queryRef": "Titulos.Faixa",
+          "nativeQueryRef": "Faixa"
+        },
+        {
+          "field": {
+            "Measure": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Medidas"
+                }
+              },
+              "Property": "Pagar em aberto"
+            }
+          },
+          "queryRef": "Medidas.Pagar em aberto",
+          "nativeQueryRef": "Pagar em aberto"
+        }
+      ]
+    }
+  },
+  {
+    "page": "orcamento",
+    "type": "card",
+    "title": "Orcamento receita",
+    "x": 24,
+    "y": 134,
+    "w": 292,
+    "h": 112,
+    "roles": {
+      "Values": [
+        {
+          "field": {
+            "Measure": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Medidas"
+                }
+              },
+              "Property": "Orcamento receita"
+            }
+          },
+          "queryRef": "Medidas.Orcamento receita",
+          "nativeQueryRef": "Orcamento receita"
+        }
+      ]
+    }
+  },
+  {
+    "page": "orcamento",
+    "type": "card",
+    "title": "Desvio receita",
+    "x": 332,
+    "y": 134,
+    "w": 292,
+    "h": 112,
+    "roles": {
+      "Values": [
+        {
+          "field": {
+            "Measure": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Medidas"
+                }
+              },
+              "Property": "Desvio receita"
+            }
+          },
+          "queryRef": "Medidas.Desvio receita",
+          "nativeQueryRef": "Desvio receita"
+        }
+      ]
+    }
+  },
+  {
+    "page": "orcamento",
+    "type": "card",
+    "title": "Orcamento despesa",
+    "x": 640,
+    "y": 134,
+    "w": 292,
+    "h": 112,
+    "roles": {
+      "Values": [
+        {
+          "field": {
+            "Measure": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Medidas"
+                }
+              },
+              "Property": "Orcamento despesa"
+            }
+          },
+          "queryRef": "Medidas.Orcamento despesa",
+          "nativeQueryRef": "Orcamento despesa"
+        }
+      ]
+    }
+  },
+  {
+    "page": "orcamento",
+    "type": "card",
+    "title": "Desvio despesa",
+    "x": 948,
+    "y": 134,
+    "w": 292,
+    "h": 112,
+    "roles": {
+      "Values": [
+        {
+          "field": {
+            "Measure": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Medidas"
+                }
+              },
+              "Property": "Desvio despesa"
+            }
+          },
+          "queryRef": "Medidas.Desvio despesa",
+          "nativeQueryRef": "Desvio despesa"
+        }
+      ]
+    }
+  },
+  {
+    "page": "orcamento",
+    "type": "clusteredColumnChart",
+    "title": "Entradas: realizado x orcado de caixa (R$)",
+    "x": 24,
+    "y": 262,
+    "w": 600,
+    "h": 260,
+    "roles": {
+      "Category": [
+        {
+          "field": {
+            "Column": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Calendario"
+                }
+              },
+              "Property": "AnoMes"
+            }
+          },
+          "queryRef": "Calendario.AnoMes",
+          "nativeQueryRef": "AnoMes"
+        }
+      ],
+      "Y": [
+        {
+          "field": {
+            "Measure": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Medidas"
+                }
+              },
+              "Property": "Recebimentos"
+            }
+          },
+          "queryRef": "Medidas.Recebimentos",
+          "nativeQueryRef": "Recebimentos"
+        },
+        {
+          "field": {
+            "Measure": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Medidas"
+                }
+              },
+              "Property": "Orcamento receita"
+            }
+          },
+          "queryRef": "Medidas.Orcamento receita",
+          "nativeQueryRef": "Orcamento receita"
+        }
+      ]
+    }
+  },
+  {
+    "page": "orcamento",
+    "type": "clusteredColumnChart",
+    "title": "Saidas: realizado x orcado de caixa (R$)",
+    "x": 640,
+    "y": 262,
+    "w": 600,
+    "h": 260,
+    "roles": {
+      "Category": [
+        {
+          "field": {
+            "Column": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Calendario"
+                }
+              },
+              "Property": "AnoMes"
+            }
+          },
+          "queryRef": "Calendario.AnoMes",
+          "nativeQueryRef": "AnoMes"
+        }
+      ],
+      "Y": [
+        {
+          "field": {
+            "Measure": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Medidas"
+                }
+              },
+              "Property": "Pagamentos"
+            }
+          },
+          "queryRef": "Medidas.Pagamentos",
+          "nativeQueryRef": "Pagamentos"
+        },
+        {
+          "field": {
+            "Measure": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Medidas"
+                }
+              },
+              "Property": "Orcamento despesa"
+            }
+          },
+          "queryRef": "Medidas.Orcamento despesa",
+          "nativeQueryRef": "Orcamento despesa"
+        }
+      ]
+    }
+  },
+  {
+    "page": "orcamento",
+    "type": "tableEx",
+    "title": "Desvio = realizado - orcado | despesa positiva e desfavoravel",
+    "x": 24,
+    "y": 538,
+    "w": 1216,
+    "h": 278,
+    "roles": {
+      "Values": [
+        {
+          "field": {
+            "Column": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Centros"
+                }
+              },
+              "Property": "Centro"
+            }
+          },
+          "queryRef": "Centros.Centro",
+          "nativeQueryRef": "Centro"
+        },
+        {
+          "field": {
+            "Measure": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Medidas"
+                }
+              },
+              "Property": "Recebimentos"
+            }
+          },
+          "queryRef": "Medidas.Recebimentos",
+          "nativeQueryRef": "Recebimentos"
+        },
+        {
+          "field": {
+            "Measure": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Medidas"
+                }
+              },
+              "Property": "Orcamento receita"
+            }
+          },
+          "queryRef": "Medidas.Orcamento receita",
+          "nativeQueryRef": "Orcamento receita"
+        },
+        {
+          "field": {
+            "Measure": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Medidas"
+                }
+              },
+              "Property": "Desvio receita"
+            }
+          },
+          "queryRef": "Medidas.Desvio receita",
+          "nativeQueryRef": "Desvio receita"
+        },
+        {
+          "field": {
+            "Measure": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Medidas"
+                }
+              },
+              "Property": "Pagamentos"
+            }
+          },
+          "queryRef": "Medidas.Pagamentos",
+          "nativeQueryRef": "Pagamentos"
+        },
+        {
+          "field": {
+            "Measure": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Medidas"
+                }
+              },
+              "Property": "Orcamento despesa"
+            }
+          },
+          "queryRef": "Medidas.Orcamento despesa",
+          "nativeQueryRef": "Orcamento despesa"
+        },
+        {
+          "field": {
+            "Measure": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Medidas"
+                }
+              },
+              "Property": "Desvio despesa"
+            }
+          },
+          "queryRef": "Medidas.Desvio despesa",
+          "nativeQueryRef": "Desvio despesa"
+        }
+      ]
+    }
+  },
+  {
+    "page": "caixa",
+    "type": "card",
+    "title": "Saldo inicio periodo",
+    "x": 24,
+    "y": 134,
+    "w": 292,
+    "h": 112,
+    "roles": {
+      "Values": [
+        {
+          "field": {
+            "Measure": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Medidas"
+                }
+              },
+              "Property": "Saldo inicio periodo"
+            }
+          },
+          "queryRef": "Medidas.Saldo inicio periodo",
+          "nativeQueryRef": "Saldo inicio periodo"
+        }
+      ]
+    }
+  },
+  {
+    "page": "caixa",
+    "type": "card",
+    "title": "Recebimentos",
+    "x": 332,
+    "y": 134,
+    "w": 292,
+    "h": 112,
+    "roles": {
+      "Values": [
+        {
+          "field": {
+            "Measure": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Medidas"
+                }
+              },
+              "Property": "Recebimentos"
+            }
+          },
+          "queryRef": "Medidas.Recebimentos",
+          "nativeQueryRef": "Recebimentos"
+        }
+      ]
+    }
+  },
+  {
+    "page": "caixa",
+    "type": "card",
+    "title": "Pagamentos",
+    "x": 640,
+    "y": 134,
+    "w": 292,
+    "h": 112,
+    "roles": {
+      "Values": [
+        {
+          "field": {
+            "Measure": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Medidas"
+                }
+              },
+              "Property": "Pagamentos"
+            }
+          },
+          "queryRef": "Medidas.Pagamentos",
+          "nativeQueryRef": "Pagamentos"
+        }
+      ]
+    }
+  },
+  {
+    "page": "caixa",
+    "type": "card",
+    "title": "Saldo acumulado",
+    "x": 948,
+    "y": 134,
+    "w": 292,
+    "h": 112,
+    "roles": {
+      "Values": [
+        {
+          "field": {
+            "Measure": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Medidas"
+                }
+              },
+              "Property": "Saldo acumulado"
+            }
+          },
+          "queryRef": "Medidas.Saldo acumulado",
+          "nativeQueryRef": "Saldo acumulado"
+        }
+      ]
+    }
+  },
+  {
+    "page": "caixa",
+    "type": "lineChart",
+    "title": "Saldo historico por mes (R$) | sem corte por categoria/centro",
+    "x": 24,
+    "y": 262,
+    "w": 600,
+    "h": 260,
+    "roles": {
+      "Category": [
+        {
+          "field": {
+            "Column": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Calendario"
+                }
+              },
+              "Property": "AnoMes"
+            }
+          },
+          "queryRef": "Calendario.AnoMes",
+          "nativeQueryRef": "AnoMes"
+        }
+      ],
+      "Y": [
+        {
+          "field": {
+            "Measure": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Medidas"
+                }
+              },
+              "Property": "Saldo acumulado"
+            }
+          },
+          "queryRef": "Medidas.Saldo acumulado",
+          "nativeQueryRef": "Saldo acumulado"
+        }
+      ]
+    }
+  },
+  {
+    "page": "caixa",
+    "type": "lineChart",
+    "title": "Cenario de carteira contratada (R$) | vencidos em corte + 30d",
+    "x": 640,
+    "y": 262,
+    "w": 600,
+    "h": 260,
+    "roles": {
+      "Category": [
+        {
+          "field": {
+            "Column": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Calendario"
+                }
+              },
+              "Property": "AnoMes"
+            }
+          },
+          "queryRef": "Calendario.AnoMes",
+          "nativeQueryRef": "AnoMes"
+        }
+      ],
+      "Y": [
+        {
+          "field": {
+            "Measure": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Medidas"
+                }
+              },
+              "Property": "Saldo projetado"
+            }
+          },
+          "queryRef": "Medidas.Saldo projetado",
+          "nativeQueryRef": "Saldo projetado"
+        }
+      ]
+    }
+  },
+  {
+    "page": "caixa",
+    "type": "tableEx",
+    "title": "Projecao: somente titulos existentes; nao inclui novas vendas/despesas",
+    "x": 24,
+    "y": 538,
+    "w": 1216,
+    "h": 278,
+    "roles": {
+      "Values": [
+        {
+          "field": {
+            "Column": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Calendario"
+                }
+              },
+              "Property": "AnoMes"
+            }
+          },
+          "queryRef": "Calendario.AnoMes",
+          "nativeQueryRef": "AnoMes"
+        },
+        {
+          "field": {
+            "Measure": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Medidas"
+                }
+              },
+              "Property": "Entradas projetadas"
+            }
+          },
+          "queryRef": "Medidas.Entradas projetadas",
+          "nativeQueryRef": "Entradas projetadas"
+        },
+        {
+          "field": {
+            "Measure": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Medidas"
+                }
+              },
+              "Property": "Saidas projetadas"
+            }
+          },
+          "queryRef": "Medidas.Saidas projetadas",
+          "nativeQueryRef": "Saidas projetadas"
+        },
+        {
+          "field": {
+            "Measure": {
+              "Expression": {
+                "SourceRef": {
+                  "Entity": "Medidas"
+                }
+              },
+              "Property": "Saldo projetado"
+            }
+          },
+          "queryRef": "Medidas.Saldo projetado",
+          "nativeQueryRef": "Saldo projetado"
+        }
+      ]
+    }
+  }
+]

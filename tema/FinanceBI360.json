@@ -1,0 +1,17 @@
+{
+  "name": "Finance BI 360",
+  "dataColors": [
+    "#087F8C",
+    "#D98735",
+    "#3465A4",
+    "#A25177",
+    "#749B66",
+    "#737A91"
+  ],
+  "background": "#EEF3F7",
+  "foreground": "#17364C",
+  "tableAccent": "#087F8C",
+  "good": "#087F6B",
+  "neutral": "#D98735",
+  "bad": "#BB4654"
+}
